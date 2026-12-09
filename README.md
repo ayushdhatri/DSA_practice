@@ -171,6 +171,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ayushdhatri/DSA_practice/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/ayushdhatri/DSA_practice/tree/main/0010-regular-expression-matching/) | Hard |
+| [0020-valid-parentheses](https://github.com/ayushdhatri/DSA_practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0087-scramble-string](https://github.com/ayushdhatri/DSA_practice/tree/main/0087-scramble-string/) | Hard |
 | [0115-distinct-subsequences](https://github.com/ayushdhatri/DSA_practice/tree/main/0115-distinct-subsequences/) | Hard |
 | [0132-palindrome-partitioning-ii](https://github.com/ayushdhatri/DSA_practice/tree/main/0132-palindrome-partitioning-ii/) | Hard |
@@ -573,6 +574,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/ayushdhatri/DSA_practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/ayushdhatri/DSA_practice/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushdhatri/DSA_practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 ## Binary Lifting
@@ -583,4 +585,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ayushdhatri/DSA_practice/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/ayushdhatri/DSA_practice/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
