@@ -1,22 +1,47 @@
+
 class Solution {
 public:
     int findTheWinner(int n, int k) {
-        queue<int>alive;
-        for(int i=1;i<=n;i++)
-            alive.push(i);
-        while(alive.size()!=1)
-        {
-            int x = k;
-            while(x>1)
-            {
-                int r = alive.front();
-                alive.pop();
-                alive.push(r);
-                x--;
+
+        vector<bool> arr(n, false);
+
+        int currIndex = 0;
+        int countDied = 0;
+
+        while (countDied < n - 1) {
+
+            int count = 1;
+
+            // Count k alive players
+            while (count < k) {
+
+                currIndex = (currIndex + 1) % n;
+
+                if (arr[currIndex] == false) {
+                    count++;
+                }
             }
-            alive.pop();
+
+            // Eliminate the kth player
+            arr[currIndex] = true;
+            countDied++;
+
+            // Move to the next player
+            currIndex = (currIndex + 1) % n;
+
+            // Skip eliminated players
+            while (arr[currIndex] == true) {
+                currIndex = (currIndex + 1) % n;
+            }
         }
-        return alive.front();
-        
+
+        // Find the remaining player
+        for (int i = 0; i < n; i++) {
+            if (arr[i] == false) {
+                return i + 1;
+            }
+        }
+
+        return -1;
     }
 };
