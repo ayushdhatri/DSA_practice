@@ -1,26 +1,28 @@
 class Solution {
 public:
     int timeRequiredToBuy(vector<int>& tickets, int k) {
-        queue<pair<int, int>>line;
+        queue<pair<int, int>>q;
         int n = tickets.size();
-        for(int i=0;i<n;i++)
-            line.push({tickets[i],i});
-        int time=0;
-        while(line.size()!=0)
-        {
-            time++;
-            int top = line.front().first;
-            int pos = line.front().second;
-            top--;
-            line.pop();
-            if(pos==k&&top==0)
-                return time;
-            if(top!=0)
-                line.push({top, pos});
+        for(int i = 0;i<n;i++){
+            q.push({i,tickets[i]});
         }
-        return 0;
-        
-        
-        
+        vector<int>timeTakenForPerson(n,0);
+        int currTime = 0;
+        while(!q.empty()){
+            int index = q.front().first;
+            int ticketPending = q.front().second;q.pop();
+            // cout<<index<<"->"<<ticketPending<<"\n";
+            ticketPending--;
+            currTime+=1;
+            timeTakenForPerson[index] = currTime;
+            if(ticketPending!=0){
+                q.push({index, ticketPending});
+            }
+        }
+        // for(int i = 0;i<n;i++){
+        //     cout<<timeTakenForPerson[i]<<" ";
+        // }
+       // cout<<endl;
+        return timeTakenForPerson[k];
     }
 };
