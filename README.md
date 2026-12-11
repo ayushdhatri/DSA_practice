@@ -137,6 +137,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/ayushdhatri/DSA_practice/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 | [1697-checking-existence-of-edge-length-limited-paths](https://github.com/ayushdhatri/DSA_practice/tree/main/1697-checking-existence-of-edge-length-limited-paths/) | Hard |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/ayushdhatri/DSA_practice/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ayushdhatri/DSA_practice/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1854-maximum-population-year](https://github.com/ayushdhatri/DSA_practice/tree/main/1854-maximum-population-year/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/ayushdhatri/DSA_practice/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2090-k-radius-subarray-averages](https://github.com/ayushdhatri/DSA_practice/tree/main/2090-k-radius-subarray-averages/) | Medium |
@@ -358,6 +359,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0933-number-of-recent-calls](https://github.com/ayushdhatri/DSA_practice/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/ayushdhatri/DSA_practice/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ayushdhatri/DSA_practice/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/ayushdhatri/DSA_practice/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ayushdhatri/DSA_practice/tree/main/3835-count-subarrays-with-cost-less-than-or-equal-to-k/) | Medium |
 ## Monotonic Queue
@@ -453,6 +455,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/ayushdhatri/DSA_practice/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ayushdhatri/DSA_practice/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/ayushdhatri/DSA_practice/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/ayushdhatri/DSA_practice/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 ## Data Stream
@@ -469,6 +472,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayushdhatri/DSA_practice/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 | [0877-stone-game](https://github.com/ayushdhatri/DSA_practice/tree/main/0877-stone-game/) | Medium |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ayushdhatri/DSA_practice/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [3850-count-sequences-to-k](https://github.com/ayushdhatri/DSA_practice/tree/main/3850-count-sequences-to-k/) | Hard |
 ## Memoization
 | Problem Name | Difficulty |
@@ -503,6 +507,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0010-regular-expression-matching](https://github.com/ayushdhatri/DSA_practice/tree/main/0010-regular-expression-matching/) | Hard |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ayushdhatri/DSA_practice/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 ## Longest Common Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
