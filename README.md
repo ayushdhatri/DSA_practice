@@ -181,6 +181,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0132-palindrome-partitioning-ii](https://github.com/ayushdhatri/DSA_practice/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0211-design-add-and-search-words-data-structure](https://github.com/ayushdhatri/DSA_practice/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0336-palindrome-pairs](https://github.com/ayushdhatri/DSA_practice/tree/main/0336-palindrome-pairs/) | Hard |
+| [0402-remove-k-digits](https://github.com/ayushdhatri/DSA_practice/tree/main/0402-remove-k-digits/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/ayushdhatri/DSA_practice/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0647-palindromic-substrings](https://github.com/ayushdhatri/DSA_practice/tree/main/0647-palindromic-substrings/) | Medium |
 | [0649-dota2-senate](https://github.com/ayushdhatri/DSA_practice/tree/main/0649-dota2-senate/) | Medium |
@@ -380,6 +381,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ayushdhatri/DSA_practice/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0402-remove-k-digits](https://github.com/ayushdhatri/DSA_practice/tree/main/0402-remove-k-digits/) | Medium |
 | [0649-dota2-senate](https://github.com/ayushdhatri/DSA_practice/tree/main/0649-dota2-senate/) | Medium |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ayushdhatri/DSA_practice/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [0881-boats-to-save-people](https://github.com/ayushdhatri/DSA_practice/tree/main/0881-boats-to-save-people/) | Medium |
@@ -596,6 +598,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0020-valid-parentheses](https://github.com/ayushdhatri/DSA_practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/ayushdhatri/DSA_practice/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushdhatri/DSA_practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0402-remove-k-digits](https://github.com/ayushdhatri/DSA_practice/tree/main/0402-remove-k-digits/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/ayushdhatri/DSA_practice/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ayushdhatri/DSA_practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/ayushdhatri/DSA_practice/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
@@ -615,5 +618,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0402-remove-k-digits](https://github.com/ayushdhatri/DSA_practice/tree/main/0402-remove-k-digits/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/ayushdhatri/DSA_practice/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 <!---LeetCode Topics End-->
